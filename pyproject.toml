@@ -16,6 +16,7 @@ test = ["pytest>=7"]
 forgesync = "forgesync.cli:main"
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["forgesync*"]
 
 [tool.pytest.ini_options]

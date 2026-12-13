@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+forgesync.egg-info/PKG-INFO
+forgesync.egg-info/SOURCES.txt
+forgesync.egg-info/dependency_links.txt
+forgesync.egg-info/entry_points.txt
+forgesync.egg-info/requires.txt
+forgesync.egg-info/top_level.txt
+tests/test_forgesync.py
