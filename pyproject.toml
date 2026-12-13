@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forgesync"
+version = "1.0.0"
+description = "Recoverable, local-first, two-way directory synchronization"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+forgesync = "forgesync.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["forgesync*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
