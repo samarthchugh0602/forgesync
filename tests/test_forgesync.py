@@ -126,6 +126,6 @@ def test_large_tree_and_cli(tmp_path: Path, monkeypatch):
 
     monkeypatch.chdir(tmp_path)
     assert main(["init", str(left), str(right)]) == ExitCode.OK
-    assert main(["sync", "--json"]) == ExitCode.OK
+    assert main(["--json", "sync"]) == ExitCode.OK
     assert main(["verify"]) == ExitCode.OK
     assert main(["status"]) == ExitCode.OK
